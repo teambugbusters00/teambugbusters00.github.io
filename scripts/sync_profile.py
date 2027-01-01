@@ -79,7 +79,7 @@ def build(readme, portrait):
     (OUT / "index.html").write_text(doc)
     (OUT / "portrait.svg").write_bytes(portrait)
     refs = "# Vijay Ramdev — open-source research portfolio\n\n> Public benchmark evidence and software engineering. Results are scoped to their evaluations.\n\n"
-    refs += "## Profiles and CVs\n- [Portfolio](" + SITE + ")\n- [GitHub](https://github.com/teambugbusters00)\n"
+    refs += "## Profiles and CVs\n- [Instagram](https://www.instagram.com/unknoww.n.n/)\n- [Portfolio](" + SITE + ")\n- [GitHub](https://github.com/teambugbusters00)\n"
     refs += f'- [Research CV]({cvs["research"]})\n- [SDE CV]({cvs["sde"]})\n\n## Research repositories\n'
     refs += "\n".join(f"- [{name}]({url}): {body.replace('**','')}" for name,url,tag,body in rows) + "\n"
     (OUT / "llms.txt").write_text(refs)
